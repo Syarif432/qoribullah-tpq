@@ -46,7 +46,7 @@ export default function Stats() {
       className="py-20 md:py-28 bg-primary text-white relative overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
-        <SectionLabel number="[06]" text="Metrik Keberhasilan" />
+        <SectionLabel number="[07]" text="Metrik Keberhasilan" />
 
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-12 pt-8">
           {data.map((item, idx) => {

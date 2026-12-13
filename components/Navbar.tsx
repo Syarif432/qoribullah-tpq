@@ -17,6 +17,7 @@ export default function Navbar() {
   const links = [
     { name: "Tentang", href: "#tentang" },
     { name: "Program", href: "#program" },
+    { name: "Kelas Bahasa", href: "#kelas-bahasa" },
     { name: "Metode", href: "#metode" },
     { name: "Biaya", href: "#biaya" },
     { name: "FAQ", href: "#faq" },
@@ -34,17 +35,25 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-6 md:px-12 flex justify-between items-center">
           <Link
             href="/"
-            className="relative w-36 h-10 transition-transform duration-300 active:scale-95"
+            className="flex items-center gap-2.5 transition-transform duration-300 active:scale-95"
           >
-            <div className="relative w-10 h-10 overflow-hidden rounded-full border border-primary/10">
+            <div className="relative w-11 h-11 shrink-0">
               <Image
-                src="/logo.png"
-                alt="TPQ Qoribullah"
+                src="/logo-icon.png"
+                alt="Logo Rumah Qur'an Qoribulloh"
                 fill
-                sizes="40px"
-                className="object-cover object-center"
+                sizes="44px"
+                className="object-contain"
                 priority
               />
+            </div>
+            <div className="leading-tight">
+              <p className="font-serif text-sm sm:text-base font-semibold text-primary tracking-wide">
+                Rumah Qur&apos;an
+              </p>
+              <p className="text-[10px] sm:text-xs tracking-[0.25em] text-text/70 uppercase">
+                Qoribulloh
+              </p>
             </div>
           </Link>
 

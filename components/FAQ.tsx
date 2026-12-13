@@ -40,7 +40,7 @@ export default function FAQ() {
     >
       <div className="max-w-4xl mx-auto px-6">
         <div className="text-center flex flex-col items-center mb-16">
-          <SectionLabel number="[09]" text="Pertanyaan Umum" />
+          <SectionLabel number="[10]" text="Pertanyaan Umum" />
           <h2 className="text-3xl font-serif text-primary tracking-tight">
             Menjawab Keraguan Ayah & Bunda
           </h2>

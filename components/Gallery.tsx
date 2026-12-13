@@ -24,7 +24,7 @@ export default function Gallery() {
       <div className="max-w-7xl mx-auto px-6 md:px-12 mb-16">
         <div className="flex justify-between items-end">
           <div>
-            <SectionLabel number="[08]" text="Galeri Kegiatan" />
+            <SectionLabel number="[09]" text="Galeri Kegiatan" />
             <h2 className="text-3xl sm:text-4xl font-serif text-primary tracking-tight">
               Dokumentasi Ruang Tumbuh Santri
             </h2>

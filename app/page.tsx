@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Programs from "@/components/Programs";
+import LanguageClass from "@/components/LanguageClass";
 import Method from "@/components/Method";
 import Benefits from "@/components/Benefits";
 import Stats from "@/components/Stats";
@@ -19,6 +20,7 @@ export default function Home() {
         <Hero />
         <About />
         <Programs />
+        <LanguageClass />
         <Method />
         <Benefits />
         <Stats />

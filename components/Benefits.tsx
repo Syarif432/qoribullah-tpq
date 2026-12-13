@@ -55,7 +55,7 @@ export default function Benefits() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24 items-start">
           {/* SISI KIRI: STICKY BRANDING HEADLINE */}
           <div className="lg:col-span-4 lg:sticky lg:top-32 space-y-4">
-            <SectionLabel number="[05]" text="Keunggulan Utama" />
+            <SectionLabel number="[06]" text="Keunggulan Utama" />
             <motion.h2
               animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: -20 }}
               transition={{ duration: 0.6, ease: "easeOut" }}

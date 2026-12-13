@@ -41,7 +41,7 @@ export default function Method() {
       className="py-24 md:py-32 bg-white border-b border-primary/5"
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12">
-        <SectionLabel number="[04]" text="Metode Belajar" />
+        <SectionLabel number="[05]" text="Metode Belajar" />
         <h2 className="text-3xl sm:text-4xl font-serif text-primary tracking-tight mb-20 max-w-xl">
           Dari mengenal huruf hingga membaca dengan percaya diri.
         </h2>

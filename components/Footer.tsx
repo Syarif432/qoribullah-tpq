@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import Image from "next/image";
+import { WHATSAPP_URL, WHATSAPP_DISPLAY } from "@/lib/site";
 
 export default function Footer() {
   const mapsUrl =
@@ -11,13 +12,13 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 pb-16 border-b border-white/10">
         {/* KOLOM 1: BRANDING & DESKRIPSI */}
         <div className="lg:col-span-4 space-y-6">
-          <div className="relative w-40 h-10 ">
+          <div className="inline-block bg-white p-3 shadow-xs">
             <Image
               src="/logo.png"
-              alt="TPQ Qoribullah"
-              height={50}
-              width={50}
-              className="object-contain object-left rounded-full"
+              alt="Logo Rumah Qur'an Qoribulloh"
+              height={120}
+              width={120}
+              className="object-contain"
             />
           </div>
           <p className="text-sm text-white/60 max-w-sm leading-relaxed">
@@ -48,6 +49,17 @@ export default function Footer() {
             />
           </div>
 
+          <p className="text-white/80">
+            WhatsApp:{" "}
+            <Link
+              href={WHATSAPP_URL}
+              target="_blank"
+              className="font-semibold text-white hover:underline"
+            >
+              {WHATSAPP_DISPLAY}
+            </Link>
+          </p>
+
           <div className="flex gap-4 pt-1 text-xs font-mono text-accent">
             <Link href={mapsUrl} target="_blank" className="hover:underline">
               Buka di Google Maps →
@@ -71,6 +83,7 @@ export default function Footer() {
             {[
               { id: "#tentang", label: "Tentang Kami" },
               { id: "#program", label: "Program Utama" },
+              { id: "#kelas-bahasa", label: "Kelas Bahasa" },
               { id: "#biaya", label: "Informasi Infaq" },
               { id: "#galeri", label: "Galeri Kegiatan" },
             ].map((nav, index) => (

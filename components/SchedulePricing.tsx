@@ -2,6 +2,7 @@
 import { motion } from "framer-motion";
 import SectionLabel from "./SectionLabel";
 import Button from "./Button";
+import { WHATSAPP_URL } from "@/lib/site";
 
 export default function SchedulePricing() {
   const containerVariants = {
@@ -35,7 +36,7 @@ export default function SchedulePricing() {
         {/* HEADER SECTION */}
         <div className="flex flex-col md:flex-row justify-between md:items-end mb-16 md:mb-20 gap-6">
           <div>
-            <SectionLabel number="[07]" text="Jadwal & Investasi" />
+            <SectionLabel number="[08]" text="Jadwal & Investasi" />
             <h2 className="text-4xl sm:text-5xl font-serif text-primary tracking-tight leading-tight">
               Transparansi Informasi Belajar &{" "}
               <span className="italic font-normal text-secondary">
@@ -184,7 +185,7 @@ export default function SchedulePricing() {
               <div className="w-full sm:w-auto shrink-0">
                 <Button
                   label="Konsultasi via WhatsApp"
-                  href={`https://wa.me/${process.env.NEXT_PUBLIC_WHATSAPP_NUMBER}`}
+                  href={WHATSAPP_URL}
                   variant="rainbow"
                   className="w-full sm:w-auto text-center"
                 />

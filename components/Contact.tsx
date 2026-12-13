@@ -1,6 +1,7 @@
 "use client";
 import React, { useState } from "react";
 import SectionLabel from "./SectionLabel";
+import { WHATSAPP_URL } from "@/lib/site";
 
 export default function Contact() {
   const [form, setForm] = useState({
@@ -27,9 +28,7 @@ export default function Contact() {
     e.preventDefault();
     const text = `Bismillah, mendaftar TPQ Qoribullah:\nNama Orang Tua: ${form.parentName}\nNama Anak: ${form.childName}\nUsia: ${form.age}\nPesan: ${form.message}`;
     window.open(
-      `https://wa.me/${
-        process.env.NEXT_PUBLIC_WHATSAPP_NUMBER
-      }?text=${encodeURIComponent(text)}`,
+      `${WHATSAPP_URL}?text=${encodeURIComponent(text)}`,
       "_blank"
     );
   };
@@ -38,7 +37,7 @@ export default function Contact() {
     <section id="daftar" className="py-24 md:py-32 bg-white">
       <div className="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
         <div className="lg:col-span-5">
-          <SectionLabel number="[10]" text="Pendaftaran Santri" />
+          <SectionLabel number="[11]" text="Pendaftaran Santri" />
           <h2 className="text-3xl sm:text-4xl font-serif text-primary tracking-tight leading-tight mb-6">
             Mulai perjalanan berkah anak bersama Al-Qur&apos;an.
           </h2>
